@@ -17,8 +17,8 @@ The model demonstrates the use of **Part Modeling** and **Surface Design** to re
 ## 📸 Screenshots
 Here are sample views of the aircraft model:  
 
-![Aircraft View 1](Screenshot 2025-08-21 112724)  
-![Aircraft View 2](Screenshot 2025-08-21 112519)  
+![Aircraft View 1](Screenshot 2025-08-21 112519.png)  
+![Aircraft View 2](Screenshot 2025-08-21 112724.png)  
 
 ## 👨‍💻 Author
 **Om Kadam**  
